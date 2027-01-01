@@ -1,5 +1,5 @@
 import re
-import random
+import secrets
 import string
 
 # Take password input
@@ -52,7 +52,7 @@ else:
 # Generate strong password suggestion
 characters = string.ascii_letters + string.digits + "!@#$%^&*"
 
-suggested_password = ''.join(random.choice(characters) for i in range(12))
+suggested_password = ''.join(secrets.choice(characters) for i in range(12))
 
 print("\nSuggested Strong Password:")
 print(suggested_password)
